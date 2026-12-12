@@ -9,6 +9,8 @@ You might choose to set a lower target if your code is deployed to older environ
 The `target` setting changes which JS features are downleveled and which are left intact.
 For example, an arrow function `() => this` will be turned into an equivalent `function` expression if `target` is ES5 or lower.
 
+`ES3` has been removed in TypeScript 6.0, and `ES5` is deprecated. Setting either one is an error unless you add `"ignoreDeprecations": "6.0"`.
+
 Changing `target` also changes the default value of [`lib`](#lib).
 You may "mix and match" `target` and `lib` settings as desired, but you could just set `target` for convenience.
 
